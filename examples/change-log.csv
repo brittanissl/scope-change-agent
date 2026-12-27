@@ -1,0 +1,8 @@
+Request,Date,Requested by,Source,Summary,Decision,Section,Price,Schedule impact,Approver,Status,Next step,Owner
+1,2027-02-22,Marcus Bell,Written request,Add the Canadian store,Change order,3.1,13080,2 weeks,Dana Whitlock,On hold until signed,Send change order 001,Project manager
+2,2027-02-23,Marcus Bell,Written request,Fix the return label address,In scope,2.1,0,None,Not needed,Ready to start,Assign the fix,Project manager
+3,2027-02-23,Priya Raman,Written request,Send payment status back to the order system,Change order,2.2,8380,1 week,Dana Whitlock,On hold until signed,Send change order,Project manager
+4,2027-02-24,Marcus Bell,Written request,Swap Sales by region for a backorder report,Trade,2.3 and 3.4,Needs estimate,Needs estimate,Dana Whitlock,On hold,Size the backorder report,Solution consultant
+5,2027-02-25,Luis Ortega,Written request,Separate training for the warehouse team,Change order,2.4,725,None,Dana Whitlock,On hold until signed,Decide to charge or waive,Project manager
+6,2027-02-25,Marcus Bell,Written request,Make the order screen more user friendly,Needs answers,2.1 and 4.3,Not yet known,Not yet known,Dana Whitlock,Waiting on client,Send three questions,Project manager
+7,2027-02-26,Priya Raman,Written request,Data file arriving March 12 instead of March 1,Assumption missed,4.1,Needs estimate,Needs estimate,Dana Whitlock,Team to review,Review the effect on testing and go live,Project manager
